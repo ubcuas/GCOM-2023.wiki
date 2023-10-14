@@ -4,7 +4,7 @@ Currently, we have the following modules:
 * MissionPlanner Scripts - Handles all of the stuff used to communicate with the drone and how
 * [CameraFeed](https://github.com/ubcuas/GCOM-2023/wiki/CameraFeed) - Handles transmitting the camera feed
 * [ODLC](https://github.com/ubcuas/GCOM-2023/wiki/ODLC) - Handles detection and classification of objects detected by the camera (only used for SUAS)
-* Remote ID - Handles the broadcast and receiving of all remote ID signals as required by the FAA
+* [Remote ID](https://github.com/ubcuas/GCOM-2023/wiki/Remote-ID) - Handles the broadcast and receiving of all remote ID signals as required by the FAA
 * Collision Detection - Handles detecting when we are going to crash
 * Rerouting - As the name implies, handles rerouting, whether due to an object in the way, collision or localization on a ground object
 
