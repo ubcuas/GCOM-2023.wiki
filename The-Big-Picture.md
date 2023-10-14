@@ -2,7 +2,7 @@ Currently, we have the following modules:
 * GCOM Backend - This is us!
 * GCOM Frontend - Handles all of the UI stuff for the ground control system
 * MissionPlanner Scripts - Handles all of the stuff used to communicate with the drone and how
-* CameraFeed - Handles transmitting the camera feed
+* [CameraFeed](https://github.com/ubcuas/GCOM-2023/wiki/CameraFeed) - Handles transmitting the camera feed
 * ODLC - Handles detection and classification of objects detected by the camera (only used for SUAS)
 * Remote ID - Handles the broadcast and receiving of all remote ID signals as required by the FAA
 * Collision Detection - Handles detecting when we are going to crash
